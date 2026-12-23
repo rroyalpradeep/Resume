@@ -1,277 +1,63 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pradeep Soni - Resume</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Pradeep Soni — Software Engineer at TradeIndia. Professional experience, projects, skills and résumé.">
+<meta name="theme-color" content="#0B1120">
+<title>Pradeep Soni | Résumé</title>
+<link rel="stylesheet" href="styles.css">
+<script src="theme.js" defer></script>
 </head>
 <body>
-  <div class="resume-container">
-    <header class="header">
-      <div class="header-content">
-        <div class="profile-info">
-          <h1>Pradeep Soni</h1>
-          <p class="title">Full-Stack Developer | B.Tech CSE</p>
-          <div class="contact-info">
-            <a href="tel:+91788066669"><i class="fas fa-phone"></i> +91 7880606669</a>
-            <a href="mailto:pradeepsoniofficial@gmail.com"><i class="fas fa-envelope"></i> pradeepsoniofficial@gmail.com</a>
-            <a href="http://www.pradeepsoni.tech" target="_blank"><i class="fas fa-globe"></i> www.pradeepsoni.tech</a>
-            <a href="https://www.linkedin.com/in/pradeepsoniofficial" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
-          </div>
-        </div>
-      </div>
-    </header>
-
-    <section class="section summary-section">
-      <h2><i class="fas fa-user"></i> Professional Summary</h2>
-      <p>
-        Final year B.Tech CSE student at Lloyd Institute of Engineering and Technology, Full-stack developer with real industry experience at TradeIndia (Infocom Network Pvt. Ltd.), where I work on backend systems, multiple high-performance backend APIs for an SFA platform, accounts workflows, and production-grade features. Strong technical foundation in React.js, MERN, Django, C++, DSA, and OOP, with a track record of delivering reliable, efficient code (90%+ accuracy and 50% faster development). Passionate about scalable system design, clean architectures, and solving real business problems through technology.
-      </p>
-    </section>
-
-    <section class="section experience-section">
-      <h2><i class="fas fa-briefcase"></i> Experience</h2>
-      <div class="job-card">
-        <div class="job-header">
-          <h3>Junior Software Developer</h3>
-          <span class="company">TradeIndia (Infocom Network Private Limited), Sec-137 Noida</span>
-          <span class="duration"><i class="fas fa-calendar-alt"></i> Aug 2025 to Present</span>
-        </div>
-        <div class="job-content">
-          <p>Working in a large-scale B2B e-commerce environment, gaining hands-on experience with real-world production systems and backend workflows. Successfully completed full knowledge transfer (KT) for the Accounts & Taxation backend module, including understanding invoice workflows, credit notes, and tax calculation logic. Studied the Accounts database architecture and backend logic, and prepared a complete Data Flow Diagram (DFD) representing the entire transaction workflow and system interactions.</p>
-          <ul class="achievements">
-            <li>Implemented the Credit Note Tax Invoicing module and delivered my first production merge to the main branch.</li>
-            <li>Appreciated by the Team Lead and Manager for the quality of EMI Report Dashboard work, accuracy, and timely delivery.</li>
-            <li>Actively contributing to debugging, enhancing backend features, and ensuring smooth integration with existing systems.</li>
-          </ul>
-        </div>
-        
-        <div class="project-item">
-          <h4><i class="fas fa-code"></i> 1. Lead Count Notification API (HL / SHL Dashboard Metrics)</h4>
-          <p>Designed and developed a high-performance REST-style API to dynamically fetch and display lead category counts (High Performing Leads, Hot Leads, Super Hot Leads, Non Hot Leads, New Registrations, GST Verified Leads) in the SFA application.</p>
-          <p><strong>Technologies:</strong> Perl (Mason), PostgreSQL, DBI/DBD::Pg, AJAX, jQuery, JSON</p>
-        </div>
-        
-        <div class="project-item">
-          <h4><i class="fas fa-code"></i> 2. Mini KYC Details API for Profile Page (SFA App)</h4>
-          <p>Developed a backend API to retrieve and display Mini KYC information on the SFA profile page, ensuring consistency with the Housekeeping Sales Lead List module.</p>
-          <p><strong>Technologies:</strong> Perl (Mason), PostgreSQL, JSON APIs, Postman</p>
-        </div>
-        
-        <div class="project-item">
-          <h4><i class="fas fa-code"></i> 3. Nearby Sellers API with Location-Based Filtering</h4>
-          <p>Designed and implemented a scalable API to fetch nearby sellers based on pin code, city, and state filters for the SFA application with category-matching logic.</p>
-          <p><strong>Technologies:</strong> Perl (Mason), PostgreSQL, Dynamic SQL, JSON APIs, Logging Framework, Postman</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section education-section">
-      <h2><i class="fas fa-graduation-cap"></i> Education</h2>
-      <div class="education-grid">
-        <div class="education-card">
-          <h3>Bachelor of Technology in CSE</h3>
-          <p class="university">Dr. A. P. J. Abdul Kalam Technical University, Lucknow</p>
-          <span class="year">2022-2026</span>
-          <span class="grade">8 CGPA</span>
-        </div>
-        <div class="education-card">
-          <h3>Intermediate</h3>
-          <p class="university">Rais Ahmed Inter College, Itwa</p>
-          <span class="year">2019-2021</span>
-          <span class="grade">81%</span>
-        </div>
-        <div class="education-card">
-          <h3>High School</h3>
-          <p class="university">Rais Ahmed Inter College, Itwa</p>
-          <span class="year">2017-2019</span>
-          <span class="grade">81%</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section skills-section">
-      <h2><i class="fas fa-cogs"></i> Skills</h2>
-      <div class="skills-grid">
-        <div class="skill-category">
-          <h3><i class="fas fa-code"></i> Programming Languages</h3>
-          <div class="skill-tags">
-            <span>C/C++</span>
-            <span>JavaScript</span>
-            <span>C#</span>
-            <span>Python</span>
-            <span>Java</span>
-            <span>SQL</span>
-          </div>
-        </div>
-        <div class="skill-category">
-          <h3><i class="fas fa-laptop-code"></i> Web Technologies</h3>
-          <div class="skill-tags">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>Tailwind CSS</span>
-            <span>React.js</span>
-            <span>EJS</span>
-            <span>Bootstrap</span>
-            <span>AJAX</span>
-            <span>jQuery</span>
-            <span>JSON</span>
-          </div>
-        </div>
-        <div class="skill-category">
-          <h3><i class="fas fa-server"></i> Backend Technologies</h3>
-          <div class="skill-tags">
-            <span>Node.js</span>
-            <span>Express.js</span>
-            <span>Django</span>
-            <span>FastAPI</span>
-            <span>Perl</span>
-            <span>RESTful APIs</span>
-            <span>.NET</span>
-          </div>
-        </div>
-        <div class="skill-category">
-          <h3><i class="fas fa-mobile-alt"></i> Mobile App Development</h3>
-          <div class="skill-tags">
-            <span>Kotlin</span>
-            <span>Android Studio</span>
-            <span>Jetpack Compose</span>
-            <span>Firebase SDK</span>
-          </div>
-        </div>
-        <div class="skill-category">
-          <h3><i class="fas fa-cloud"></i> Cloud & DevOps</h3>
-          <div class="skill-tags">
-            <span>AWS (EC2, S3, Lambda)</span>
-            <span>CI/CD</span>
-            <span>GitHub Actions</span>
-            <span>Azure</span>
-            <span>Docker</span>
-            <span>Kubernetes</span>
-            <span>Jenkins</span>
-          </div>
-        </div>
-        <div class="skill-category">
-          <h3><i class="fas fa-database"></i> Databases</h3>
-          <div class="skill-tags">
-            <span>PostgreSQL</span>
-            <span>MySQL</span>
-            <span>MongoDB</span>
-            <span>SQLite</span>
-            <span>Firebase</span>
-            <span>Query Optimization</span>
-          </div>
-        </div>
-        <div class="skill-category">
-          <h3><i class="fas fa-tools"></i> Tools & IDEs</h3>
-          <div class="skill-tags">
-            <span>Git</span>
-            <span>GitHub</span>
-            <span>VS Code</span>
-            <span>PyCharm</span>
-            <span>IntelliJ</span>
-            <span>Android Studio</span>
-            <span>Arduino IDE</span>
-            <span>Figma</span>
-            <span>Postman</span>
-            <span>Jira</span>
-            <span>Bitbucket</span>
-          </div>
-        </div>
-        <div class="skill-category">
-          <h3><i class="fas fa-language"></i> Languages</h3>
-          <div class="skill-tags">
-            <span>Hindi</span>
-            <span>English</span>
-            <span>German (beginner)</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section projects-section">
-      <h2><i class="fas fa-project-diagram"></i> Projects</h2>
-      
-      <div class="project-card">
-        <div class="project-header">
-          <h3>MultiRoleShop - Multi-Role E-Commerce Platform</h3>
-          <span class="project-date">Nov 2025</span>
-        </div>
-        <p>Built a Django-based e-commerce platform with multi-role support (Users, Vendors, Admins) featuring OTP authentication, product approval workflows, shopping cart, Razorpay secure online payments, role-based dashboards, secure transactions, product search/filtering, and analytics.</p>
-        <p><strong>Tech Stack:</strong> Django, SQLite, HTML, CSS, JavaScript, Tailwind CSS, Razorpay API, SMTP, Pillow</p>
-      </div>
-      
-      <div class="project-card">
-        <div class="project-header">
-          <h3>Smart Home Automation System using ESP8266 and Android App</h3>
-          <span class="project-date">July 2025</span>
-        </div>
-        <p>Designed a smart home automation system enabling remote control of electrical appliances (bulbs, fans, motor etc.) via Wi-Fi through a custom Android mobile app. Configured ESP8266 NodeMCU to process REST API commands using Django backend, with sync via Firebase.</p>
-        <p><strong>Software Tech:</strong> Jetpack Compose (Kotlin), REST APIs, Firebase, Arduino IDE, HTTP Client</p>
-        <p><strong>Hardware Tech:</strong> ESP8266 MCU, Relay Module, Bulb, Breadboard, Jumper Wires, Power Adapter</p>
-      </div>
-      
-      <div class="project-card">
-        <div class="project-header">
-          <h3>MyBlog - New Technology and Innovation Blog</h3>
-          <span class="project-date">May 2025</span>
-        </div>
-        <p>Developed a responsive blogging platform with user authentication and CRUD operations for blog posts. Implemented RESTful API endpoints for seamless data retrieval and manipulation. Used MySQL with SQL queries to manage efficient data storage and retrieval.</p>
-        <p><strong>Tech Stack:</strong> EJS, CSS, JavaScript, Node.js, Express.js, SQL</p>
-      </div>
-    </section>
-
-    <section class="section profiles-section">
-      <h2><i class="fas fa-code-branch"></i> Coding Profiles</h2>
-      <div class="profiles-grid">
-        <a href="https://github.com/rroyalpradeep" target="_blank" class="profile-link">
-          <i class="fab fa-github"></i> GitHub
-        </a>
-        <a href="https://leetcode.com/u/pradeep884/" target="_blank" class="profile-link">
-          <i class="fas fa-code"></i> LeetCode
-        </a>
-        <a href="https://www.hackerrank.com/pradeepsonioffi1" target="_blank" class="profile-link">
-          <i class="fab fa-hackerrank"></i> HackerRank
-        </a>
-        <a href="https://www.codechef.com/users/pradeep_soni" target="_blank" class="profile-link">
-          <i class="fas fa-utensils"></i> CodeChef
-        </a>
-        <a href="https://codolio.com/profile/rroyalpradeep" target="_blank" class="profile-link">
-          <i class="fas fa-code"></i> Codolio
-        </a>
-      </div>
-    </section>
-
-    <section class="section certifications-section">
-      <h2><i class="fas fa-certificate"></i> Certifications</h2>
-      <ul class="cert-list">
-        <li><i class="fas fa-trophy"></i> 1st Runner up CODE – QUEST Hackathon, Lloyd Institute of Engineering and Technology (2023)</li>
-        <li><i class="fas fa-medal"></i> Pitch Cypher – Lloyd Institute of Engineering and Technology (2024)</li>
-        <li><i class="fas fa-clipboard"></i> Policy Workshop – Niti: The Policy Lab, Kirori Mal College, University of Delhi (2025)</li>
-        <li><i class="fas fa-award"></i> 3rd Runner-up – HashHacks 7.0, Cluster of Innovation, University of Delhi (2025)</li>
-        <li><i class="fas fa-certificate"></i> Data Structures & Algorithms in C/C++ (2024)</li>
-      </ul>
-    </section>
-
-    <section class="section achievements-section">
-      <h2><i class="fas fa-star"></i> Achievements & Awards</h2>
-      <ul class="achievement-list">
-        <li><i class="fas fa-certificate"></i> Earned recognition for securing four offer letters from different companies during campus placements — awarded for outstanding performance and multi-company selection (July 2025)</li>
-        <li><i class="fas fa-check-circle"></i> Completed 300+ problems on LeetCode with 5 Badges</li>
-        <li><i class="fas fa-trophy"></i> Secured 1st Runner-up position in Coding Competition – LIET (Dec 2023)</li>
-        <li><i class="fas fa-hands-helping"></i> International Conference Volunteer – LIET (Feb 2024)</li>
-      </ul>
-    </section>
-  </div>
-  
-  <div class="download-btn-container">
-    <a href="Pradeep Soni.pdf" download="Pradeep_Resume.pdf" class="download-btn">
-      <i class="fas fa-download"></i> Download Resume
-    </a>
-  </div>
-</body>
-</html>
-
+<a class="skip" href="#resume">Skip to résumé</a>
+<header class="toolbar"><nav class="nav" aria-label="Résumé controls">
+<a class="brand" href="https://www.pradeepsoni.tech/" aria-label="Pradeep Soni portfolio">PS<span>.</span></a>
+<a class="back" href="https://www.pradeepsoni.tech/">← Portfolio</a>
+<div class="actions"><button id="theme" type="button" aria-label="Switch to light theme" aria-pressed="false">Light mode</button><button id="print" type="button">Print résumé</button><a class="primary" href="Pradeep%20Soni.pdf" download="Pradeep Soni.pdf">↓ Download PDF</a></div>
+</nav></header>
+<main id="resume" class="shell">
+<header class="hero">
+<div class="eyebrow"><span class="status-dot"></span> SOFTWARE ENGINEER · RÉSUMÉ</div>
+<h1>Pradeep Soni<span>.</span></h1>
+<p class="lead">Building reliable APIs, efficient databases and modern web applications.</p>
+<p class="role">Software Developer <span>·</span> TradeIndia <span>·</span> Aug 2025 – Present</p>
+<ul class="contacts"><li><a href="tel:+917880606669">+91 7880606669</a></li><li><a href="mailto:pradeepsoniofficial@gmail.com">pradeepsoniofficial@gmail.com</a></li><li><a href="https://www.linkedin.com/in/pradeepsoniofficial">LinkedIn ↗</a></li><li><a href="https://github.com/rroyalpradeep">GitHub ↗</a></li><li><a href="https://www.pradeepsoni.tech/">Portfolio ↗</a></li></ul>
+<div class="metrics" aria-label="Highlights"><div><strong>15+</strong><span>Production backend APIs</span></div><div><strong>~60%</strong><span>Reduced dashboard database overhead</span></div><div><strong>350+</strong><span>DSA problems solved</span></div></div>
+</header>
+<div class="grid">
+<div class="main-column">
+<section class="panel" id="summary"><h2><span>01</span> Professional summary</h2><p>Software Engineer at TradeIndia, developing enterprise-scale applications, production backend services, PostgreSQL query optimizations and microservice-based solutions. Strong foundation in Angular, JavaScript, TypeScript, Node.js, REST APIs and database management, with experience collaborating across teams throughout the software delivery lifecycle.</p></section>
+<section class="panel" id="experience"><h2><span>02</span> Experience</h2><div class="item-title"><h3>Software Developer</h3><time>Aug 2025 – Present</time></div><p class="sub">TradeIndia (Infocom Network Pvt. Ltd.)</p><p>Designed and shipped 15+ production backend APIs for a large-scale B2B marketplace, working through requirements, architecture, development, review and CI/CD deployment in an Agile environment.</p>
+<div class="work"><h4>Lead Count Dashboard Microservice</h4><p>Reduced SFA dashboard database overhead by approximately 60%, consolidating six or more lead-category queries into one database round-trip using PostgreSQL FILTER aggregations.</p></div>
+<div class="work"><h4>Mini KYC Details APIs</h4><p>Designed a JSON-based retrieval API aligned with existing SFA data schemas and validated edge cases and schema consistency in 15+ structured Postman test scenarios.</p></div>
+<div class="work"><h4>Nearby Sellers Location Microservice</h4><p>Enabled seller discovery across pin code, city and state with dynamic pagination and conditional query construction for large-scale B2B datasets.</p></div>
+<div class="work"><h4>Credit Note Tax Invoicing Workflow</h4><p>Delivered the GST-compliant workflow to production by integrating Accounts, GST and taxation modules within Agile sprint cycles.</p></div>
+</section>
+<section class="panel" id="projects"><h2><span>03</span> Selected projects</h2>
+<article class="project"><div class="item-title"><h3>MyBlog</h3><time>May 2025</time></div><p class="sub">Technology Blogging Platform</p><p>Full CRUD blog management with REST API endpoints, authenticated user workflows and optimized relational queries.</p><ul class="tags"><li>Node.js</li><li>Express.js</li><li>MySQL</li></ul></article>
+<article class="project"><div class="item-title"><h3>Smart Home Automation System</h3><time>July 2025</time></div><p>Remote appliance control through a Django REST backend, Firebase synchronization and a Kotlin Android app built with Jetpack Compose.</p><ul class="tags"><li>Django</li><li>REST APIs</li><li>Firebase</li><li>Kotlin</li></ul></article>
+<article class="project"><div class="item-title"><h3>MultiRoleShop</h3><time>Nov 2025</time></div><p class="sub">Multi-role E-commerce Platform</p><p>Role-based access for users, vendors and admins, OTP verification, product approval, cart and checkout flows, Razorpay integration and responsive dashboards.</p><ul class="tags"><li>Python / Django</li><li>Tailwind CSS</li><li>JavaScript</li></ul></article>
+</section>
+</div>
+<aside class="side-column" aria-label="Skills, education and achievements">
+<section class="panel" id="skills"><h2><span>04</span> Skills</h2>
+<div class="skill"><h3>Frontend</h3><p>Angular, TypeScript, JavaScript, React.js, HTML5, CSS3, Tailwind CSS</p></div>
+<div class="skill"><h3>Backend</h3><p>Node.js, Express.js, NestJS, REST APIs, Microservices, Django</p></div>
+<div class="skill"><h3>Databases</h3><p>MongoDB, PostgreSQL, MySQL, Redis</p></div>
+<div class="skill"><h3>Programming</h3><p>JavaScript, TypeScript, Python, Java, C/C++, Perl, SQL</p></div>
+<div class="skill"><h3>Core CS</h3><p>DSA, OOP, DBMS, operating systems, design patterns</p></div>
+<div class="skill"><h3>Cloud &amp; DevOps</h3><p>AWS (EC2, S3, Lambda), Docker, Kubernetes, Jenkins, CI/CD</p></div>
+<div class="skill"><h3>Tools</h3><p>Git, GitHub, Bitbucket, Jira, Postman</p></div>
+<div class="skill"><h3>Soft skills</h3><p>Communication, teamwork, time management, adaptability, brainstorming</p></div>
+</section>
+<section class="panel" id="education"><h2><span>05</span> Education</h2>
+<div class="skill"><h3>B.Tech in CSE</h3><p>Dr. A. P. J. Abdul Kalam Technical University, Lucknow</p><p class="sub">2022–2026 · 8 CGPA</p></div>
+<div class="skill"><h3>Intermediate</h3><p>Rais Ahmed Inter College, Itwa</p><p class="sub">2019–2021 · 81%</p></div>
+<div class="skill"><h3>High School</h3><p>Rais Ahmed Inter College, Itwa</p><p class="sub">2017–2019 · 81%</p></div>
+</section>
+<section class="panel" id="achievements"><h2><span>06</span> Achievements</h2><ul class="facts"><li>350+ DSA problems solved</li><li>Third runner-up, HashHacks 7.0 (2025)</li><li>First runner-up, Code-Quest (2023)</li><li>Recognition for securing four campus-placement offers (2025)</li><li>International conference volunteer, LIET (2024)</li></ul></section>
+<section class="panel" id="certifications"><h2><span>07</span> Certifications</h2><ul class="facts"><li>Data Structures &amp; Algorithms in C/C++ (2024)</li><li>Pitch Cypher, LIET (2024)</li><li>Policy Workshop – Niti, Kirori Mal College, University of Delhi (2025)</li><li>Code-Quest, LIET (2023)</li><li>HashHacks 7.0, University of Delhi (2025)</li></ul></section>
+<section class="panel" id="coding"><h2><span>08</span> Coding profiles</h2><ul class="profiles"><li><a href="https://github.com/rroyalpradeep">GitHub ↗</a></li><li><a href="https://leetcode.com/u/pradeep884/">LeetCode ↗</a></li><li><a href="https://hackerrank.com/pradeepsonioffi1">HackerRank ↗</a></li><li><a href="https://codechef.com/users/pradeep_soni">CodeChef ↗</a></li><li><a href="https://codolio.com/profile/rroyalpradeep">Codolio ↗</a></li></ul></section>
+</aside></div>
+<footer><a href="https://www.pradeepsoni.tech/">← Back to portfolio</a><span>Pradeep Soni · Résumé</span></footer>
+</main></body></html>
